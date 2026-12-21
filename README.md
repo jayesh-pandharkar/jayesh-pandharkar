@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Jayesh <img height="40" src="https://emoji.gg/assets/emoji/7333-parrotdance.gif"></h1>
 <h3 align="center">A passionate Java and Spring developer from Pune, India </h3>
 
-- 🔭 I’m currently working on my **Production Grade Ecommerce API Project(CommerceX)**
+- 🔭 I’m currently working on my **Production Grade Ecommerce API Project.**
 
 - 🌱 I’m currently mastering **Java, Spring, and Microservices.**
 
